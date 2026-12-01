@@ -12,11 +12,6 @@ Building useful digital experiences through code, curiosity, and continuous lear
 [![Email](https://img.shields.io/badge/Email-Say_hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rochan.tech@gmail.com)
 
 </div>
-
-<p align="center">
-  <img src="assets/profile-banner.svg" alt="Rochan M. — Software Developer, building ideas into digital experiences" width="100%">
-</p>
-
 ---
 
 ## About Me
@@ -112,15 +107,6 @@ I use these technologies in projects and learning. I'm continuously developing m
 
 ---
 
-## Currently Learning
-
-- Java and problem-solving with Data Structures & Algorithms
-- Building frontend applications with React and JavaScript
-- Designing and developing backend APIs
-- Working with databases and application architecture
-- Exploring AI integration in practical software products
-
----
 
 ## GitHub
 
