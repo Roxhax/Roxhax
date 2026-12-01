@@ -1,207 +1,152 @@
-# 👋 Hey, I'm Rochan M.
 
-### Software Developer · Full-Stack Enthusiast · Founder of ROX Technologies
+<div align="center">
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&height=240&color=0:080D19,50:102A50,100:0879C9&text=ROCHAN%20M.&fontColor=FFFFFF&fontSize=56&fontAlignY=42&desc=BUILDING%20DIGITAL%20EXPERIENCES&descSize=14&descAlignY=63&animation=fadeIn">
-    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=rect&height=240&color=0:F0F5FF,50:DCEBFF,100:BBD9FF&text=ROCHAN%20M.&fontColor=14233F&fontSize=56&fontAlignY=42&desc=BUILDING%20DIGITAL%20EXPERIENCES&descSize=14&descColor=294D7A&descAlignY=63&animation=fadeIn">
-    <img src="https://capsule-render.vercel.app/api?type=rect&height=240&color=0:080D19,100:0879C9&text=ROCHAN%20M.&fontColor=FFFFFF&fontSize=56&fontAlignY=42&desc=BUILDING%20DIGITAL%20EXPERIENCES&descSize=14&descAlignY=63" width="100%" alt="Rochan M. — Building Digital Experiences">
-  </picture>
-</p>
+# Hey, I'm Rochan M. 👋
 
-<p align="center">
-  <a href="https://github.com/Roxhax">
-    <img src="https://img.shields.io/badge/GitHub-Roxhax-111827?style=flat-square&logo=github&logoColor=white" alt="GitHub">
-  </a>
-  <a href="https://www.linkedin.com/in/rochan--m/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="mailto:rochan.tech@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email">
-  </a>
-</p>
+### Software Developer · Full-Stack Enthusiast · Founder of ROXX Technologies
+
+Building useful digital experiences through code, curiosity, and continuous learning.
+
+[![GitHub](https://img.shields.io/badge/GitHub-Roxhax-181717?style=for-the-badge&logo=github)](https://github.com/Roxhax)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/rochan--m/)
+[![Email](https://img.shields.io/badge/Email-Say_hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rochan.tech@gmail.com)
+
+</div>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=268BFF&center=true&vCenter=true&width=650&lines=Full-Stack+Development+Enthusiast;Turning+Ideas+Into+Digital+Products;Building+%40+ROX+Technologies;Learning%2C+Building%2C+Evolving." alt="Typing introduction">
-</p>
-
-<p align="center">
-  <i>Engineering ideas into meaningful digital experiences.</i>
+  <img src="assets/profile-banner.svg" alt="Rochan M. — Software Developer, building ideas into digital experiences" width="100%">
 </p>
 
 ---
 
-## ◈ 01 — About Me
+## About Me
 
-I'm a Computer Science and Engineering student passionate about software development, problem-solving, and building products that solve real-world problems.
+I'm a Computer Science and Engineering student interested in software engineering, full-stack development, and building products that solve practical problems.
 
-I believe great software isn't just about writing code — it's about understanding problems, designing thoughtful solutions, and continuously improving the experience.
+I enjoy taking ideas from concept to implementation — understanding the problem, designing a solution, building the application, and improving it through feedback.
 
-- 🎓 Computer Science & Engineering student
-- 💻 Interested in Full-Stack Development and Software Engineering
-- 🚀 Building digital products and practical applications
-- 🏢 Building **ROX Technologies**
-- 🌱 Currently strengthening Java, DSA, React, Backend Development and AI integration
-- 🎯 Focused on becoming a better engineer through consistent building and learning
+- 🎓 Computer Science and Engineering student
+- 💻 Interested in software engineering and full-stack development
+- 🚀 Building **ROXX Technologies**
+- 🧩 Creating practical applications and exploring product ideas
+- 🌱 Currently strengthening Java, DSA, React, backend development, and AI integration
+- 🎯 Focused on learning by building and improving consistently
 
-> **My philosophy:** Learn deeply. Build fearlessly. Improve continuously.
-
----
-
-## ◈ 02 — What I'm Building
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🚀 ROX Technologies</h3>
-      A technology brand focused on modern websites, web applications, and practical digital solutions.
-      <br><br>
-      <b>Focus:</b> Web Development · Software Solutions · Digital Products
-      <br><br>
-      <a href="https://github.com/Roxhax/Rox_Technologies">Explore Repository →</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>⚡ Developer Workspace</h3>
-      Exploring an all-in-one development environment designed to simplify everyday developer workflows and reduce tool switching.
-      <br><br>
-      <b>Focus:</b> Developer Productivity · Tool Integration · Automation
-      <br><br>
-      <sub>Research · Design · Development</sub>
-    </td>
-  </tr>
-</table>
+> **Build with purpose. Learn continuously. Improve every iteration.**
 
 ---
 
-## ◈ 03 — Featured Projects
+## What I'm Working On
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>01. ROX Technologies</h3>
-      Building a technology brand focused on modern websites, web applications, and digital solutions.
-      <br><br>
-      <b>Tech:</b> React · Spring Boot · PostgreSQL
-      <br><br>
-      <a href="https://github.com/Roxhax/Rox_Technologies">Explore Repository →</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>02. Student Attendance Portal</h3>
-      A role-based attendance management application designed to simplify attendance tracking and administration.
-      <br><br>
-      <b>Tech:</b> React · FastAPI · SQL
-      <br><br>
-      <a href="https://github.com/Roxhax/student-attendance-portal">Explore Repository →</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>03. Campus Care AI</h3>
-      An AI-assisted campus complaint management platform focused on categorization, prioritization, and complaint tracking.
-      <br><br>
-      <b>Focus:</b> AI · Automation · Workflow Management
-      <br><br>
-      <a href="https://github.com/CampusCareAi">Explore GitHub Organization →</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>04. Contractor Flow Pro</h3>
-      A contractor marketplace dashboard concept featuring activity monitoring, ratings, verification insights, and management workflows.
-      <br><br>
-      <b>Status:</b> In Development
-      <br><br>
-      <sub>Repository coming soon.</sub>
-    </td>
-  </tr>
-</table>
+### ROXX Technologies
+
+Building a technology venture focused on websites, web applications, and practical digital solutions.
+
+**Current direction:** Web development · Software solutions · Digital products
+
+### Developer Workspace — Concept
+
+Exploring an all-in-one workspace that brings common developer workflows together and reduces the need to switch between disconnected tools.
+
+**Exploring:** Developer productivity · Tool integration · Workflow automation
 
 ---
 
-## ◈ 04 — Tech Stack & Tools
+## Featured Projects
 
-### Programming Languages
+### 01. Student Attendance Portal
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java,python,js,html,css" alt="Programming languages">
-</p>
+A role-based attendance management application designed to simplify attendance tracking and administration.
 
-### Frontend Development
+**Technology:** React · FastAPI · SQL
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,vite,tailwind" alt="Frontend technologies">
-</p>
+[View project repository](https://github.com/Roxhax/student-attendance-portal)
 
-### Backend & Database
+### 02. Campus Care AI
 
-<p>
-  <img src="https://skillicons.dev/icons?i=spring,fastapi,nodejs,postgres,mysql" alt="Backend technologies">
-</p>
+An AI-assisted campus complaint management project focused on complaint categorization, prioritization, and status tracking.
 
-### Developer Tools
+**Focus:** AI-assisted workflows · Complaint management · Automation
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,docker,postman" alt="Developer tools">
-</p>
+[Visit CampusCareAi on GitHub](https://github.com/CampusCareAi)
 
----
+*CampusCareAi is the project's GitHub organization.*
 
-## ◈ 05 — GitHub Analytics
+### 03. Contractor Flow Pro
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Roxhax&show_icons=true&hide_border=true&rank_icon=github&theme=transparent&include_all_commits=true" alt="GitHub statistics">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Roxhax&layout=compact&hide_border=true&theme=transparent&langs_count=6" alt="Most used languages">
-</p>
+A contractor marketplace dashboard concept featuring activity, ratings, verification insights, and management workflows.
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Roxhax&theme=transparent&hide_border=true" width="70%" alt="GitHub contribution streak">
-</p>
-
-### Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Roxhax&bg_color=00000000&color=268BFF&line=268BFF&point=6DC8FF&area=true&area_color=268BFF&hide_border=true" width="100%" alt="GitHub contribution activity">
-</p>
+**Status:** In development · Repository not yet public
 
 ---
 
-## ◈ 06 — Beyond Coding
+## Technologies & Tools
 
-- 🧠 Exploring software architecture and development workflows.
-- 🛠️ Experimenting with new technologies and development tools.
-- 💡 Turning concepts into functional applications.
-- 📚 Learning through hands-on projects and problem-solving.
-- 🚀 Exploring ideas that can become useful digital products.
+I use these technologies in projects and learning. I'm continuously developing my skills across the stack.
+
+**Languages**
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111111)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+**Frontend**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+
+**Backend & Databases**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+**Developer Tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 ---
 
-## ◈ 07 — Let's Connect
+## Currently Learning
 
-I'm always open to connecting with developers, collaborating on interesting projects, sharing ideas, and exploring opportunities.
-
-<p align="center">
-  <a href="https://github.com/Roxhax">
-    <img src="https://img.shields.io/badge/GitHub-Follow-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
-  <a href="https://www.linkedin.com/in/rochan--m/">
-    <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="mailto:rochan.tech@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
-</p>
-
-<p align="center">
-  <b>Have an idea? Let's build something meaningful.</b>
-</p>
+- Java and problem-solving with Data Structures & Algorithms
+- Building frontend applications with React and JavaScript
+- Designing and developing backend APIs
+- Working with databases and application architecture
+- Exploring AI integration in practical software products
 
 ---
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=100&color=0:080D19,100:102A50&section=footer" width="100%" alt="Footer banner">
-  <br>
-  <b>INQUIRE. INNOVATE. INSPIRE.</b>
-  <br>
-  <sub>Designed with intention. Built with curiosity. Powered by consistency.</sub>
-  <br><br>
-  <img src="https://komarev.com/ghpvc/?username=Roxhax&style=flat-square&color=268BFF&label=PROFILE+VIEWS" alt="Profile views">
-</p>
+## GitHub
+
+I prefer showing my actual work over displaying third-party generated contribution numbers. You can explore my repositories and GitHub's native contribution graph directly:
+
+<div align="center">
+
+[![Explore repositories](https://img.shields.io/badge/EXPLORE-REPOSITORIES-1F6FEB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Roxhax?tab=repositories)
+[![Follow](https://img.shields.io/badge/FOLLOW-ROXHAX-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Roxhax)
+
+</div>
+
+---
+
+## Let's Connect
+
+I'm open to connecting with developers, collaborating on interesting projects, exchanging ideas, and exploring software engineering opportunities.
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/Roxhax)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/rochan--m/)
+[![Email](https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rochan.tech@gmail.com)
+
+**Have an idea? Let's build something meaningful.**
+
+*INQUIRE. INNOVATE. INSPIRE.*
+
+</div>
