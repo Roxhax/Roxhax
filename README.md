@@ -12,7 +12,7 @@ Building useful digital experiences through code, curiosity, and continuous lear
 [![Email](https://img.shields.io/badge/Email-Say_hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rochan.tech@gmail.com)
 
 </div>
----
+
 
 ## About Me
 
